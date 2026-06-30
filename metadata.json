@@ -1,0 +1,6 @@
+{
+  "name": "Setup Studio",
+  "description": "Professional Discord Server Setup Service",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
